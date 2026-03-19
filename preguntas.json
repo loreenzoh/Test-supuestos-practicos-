@@ -1,0 +1,84 @@
+{
+  "preguntas": [
+    {
+      "id": 1,
+      "bloque": "SUPUESTO S-035: Menores, Identificación y Tráfico",
+      "enunciado": "¿Puede proceder a la detención de las menores por los hechos acaecidos (insultos, amenazas y agresiones en el instituto)?",
+      "opciones": {
+        "a": "Sí, es un delito menos grave pero, requiere denuncia de la persona agraviada o su representante legal.",
+        "b": "No, al ser menores de edad no procede detención.",
+        "c": "Sí, debido a que existen varios delitos, entre ellos, delitos menos grave."
+      },
+      "respuesta_correcta": "c",
+      "justificacion_general": "Pluralidad de delitos menos graves permiten la detención técnica.",
+      "feedback_incorrectas": {
+        "a": "Incorrecto. Aunque algunos delitos requieren denuncia, la clave que ampara la detención policial en este supuesto práctico es la pluralidad de delitos menos graves.",
+        "b": "Incorrecto. A los menores infractores (a partir de los 14 años) sí se les puede detener aplicando la Ley de Responsabilidad Penal de los Menores si la gravedad de los hechos lo justifica."
+      }
+    },
+    {
+      "id": 2,
+      "bloque": "SUPUESTO S-035: Menores, Identificación y Tráfico",
+      "enunciado": "Los sujetos del ejercicio son responsables criminalmente con arreglo al Código Penal:",
+      "opciones": {
+        "a": "No, conforme al artículo 19 del Código penal.",
+        "b": "Sí, conforme al artículo 20 del Código penal.",
+        "c": "Ninguna opción es correcta."
+      },
+      "respuesta_correcta": "a",
+      "justificacion_general": "Los menores de 18 años no tienen responsabilidad penal vía CP (Art. 19 CP).",
+      "feedback_incorrectas": {
+        "b": "Incorrecto. El artículo 20 del CP regula las causas de exención (como anomalías psíquicas o legítima defensa), pero la minoría de edad se rige por el artículo 19 y su ley especial.",
+        "c": "Incorrecto. La opción 'a' sí es correcta al referenciar el precepto exacto (Art. 19)."
+      }
+    },
+    {
+      "id": 3,
+      "bloque": "SUPUESTO S-035: Menores, Identificación y Tráfico",
+      "enunciado": "Si María negara la entrada a los agentes y les impidiera de forma activa su entrada en el domicilio (sin mandamiento ni flagrancia):",
+      "opciones": {
+        "a": "Procedería la detención de María por un delito de desobediencia grave al agente de la autoridad (artículo 556 CP).",
+        "b": "Procedería la identificación de María por una infracción a la normativa de seguridad ciudadana de desobediencia al agente de la autoridad (artículo 36.6 LOPSC).",
+        "c": "El agente no está amparado legalmente a la entrada en el domicilio al no darse los requisitos del artículo 18 de la Constitución (CE) o 15 de la LOPSC."
+      },
+      "respuesta_correcta": "c",
+      "justificacion_general": "Sin consentimiento, flagrancia o urgencia, la entrada es ilegítima.",
+      "feedback_incorrectas": {
+        "a": "Incorrecto. No existe delito de desobediencia si la orden policial de entrar es ilegítima por vulnerar el derecho fundamental a la inviolabilidad del domicilio.",
+        "b": "Incorrecto. Negarse a una entrada ilegítima en el propio domicilio es el ejercicio de un derecho constitucional, no una infracción de la LOPSC."
+      }
+    },
+    {
+      "id": 4,
+      "bloque": "SUPUESTO S-035: Menores, Identificación y Tráfico",
+      "enunciado": "Si a un ciudadano le incautan una dosis de cocaína en vía pública:",
+      "opciones": {
+        "a": "Se le propone para sanción por el artículo 36.6 LOPSC en grado mínimo.",
+        "b": "Se le propone para sanción por el artículo 36.16 LOPSC en grado mínimo.",
+        "c": "Se le propone para sanción por el artículo 36.6 LOPSC en grado medio."
+      },
+      "respuesta_correcta": "b",
+      "justificacion_general": "Infracción por tenencia de drogas en lugares públicos (Art. 36.16 LOPSC).",
+      "feedback_incorrectas": {
+        "a": "Incorrecto. El artículo 36.6 de la LOPSC tipifica la desobediencia o resistencia a la autoridad, no el consumo o tenencia ilícita de drogas.",
+        "c": "Incorrecto. Además de citar el artículo equivocado (36.6), propone directamente el grado medio sin que el supuesto describa circunstancias agravantes que lo justifiquen."
+      }
+    },
+    {
+      "id": 5,
+      "bloque": "SUPUESTO S-035: Menores, Identificación y Tráfico",
+      "enunciado": "El conductor de un turismo que se salta un STOP, circula a 29 km/h con tasa de 0,60 mg/l y colisiona, ha cometido:",
+      "opciones": {
+        "a": "Del artículo 152.2 CP + artículo 384 CP + artículo 379.2 СР.",
+        "b": "Del artículo 152.1 + 382 bis CP.",
+        "c": "Del artículo 152.2 CP."
+      },
+      "respuesta_correcta": "b",
+      "justificacion_general": "Imprudencia grave con resultado de lesiones y abandono del lugar (152.1 + 382 bis CP).",
+      "feedback_incorrectas": {
+        "a": "Incorrecto. En los concursos de normas de tráfico, la conducción bajo la influencia (379.2) suele quedar absorbida por la lesión por imprudencia grave. Además, sobra la imputación del 384.",
+        "c": "Incorrecto. Al omitir el artículo 382 bis, esta opción deja sin sancionar penalmente la conducta de abandonar el lugar del accidente, y califica erróneamente el nivel de imprudencia."
+      }
+    }
+  ]
+}

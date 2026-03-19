@@ -1,0 +1,56 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f6;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+.contenedor {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    max-width: 600px;
+    width: 100%;
+}
+.tema {
+    color: #0056b3;
+    font-weight: bold;
+    margin-bottom: 20px;
+    font-size: 0.9em;
+}
+button.opcion {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background-color: #fdfdfd;
+    cursor: pointer;
+    text-align: left;
+    font-size: 1em;
+    transition: 0.3s;
+}
+button.opcion:hover { background-color: #e9ecef; }
+button.opcion.correcta { background-color: #d4edda; border-color: #28a745; }
+button.opcion.incorrecta { background-color: #f8d7da; border-color: #dc3545; }
+#feedback {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 5px;
+}
+#feedback.exito { background-color: #d4edda; color: #155724; }
+#feedback.error { background-color: #f8d7da; color: #721c24; }
+.oculto { display: none; }
+#btn-siguiente {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #0056b3;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+}
