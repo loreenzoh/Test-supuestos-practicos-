@@ -2,7 +2,7 @@
   "preguntas": [
     {
       "id": 1,
-      "bloque": "SUPUESTO S-035: Menores, Identificación y Tráfico",
+      "bloque": "Seguridad Ciudadana",
       "enunciado": "¿Puede proceder a la detención de las menores por los hechos acaecidos (insultos, amenazas y agresiones en el instituto)?",
       "opciones": {
         "a": "Sí, es un delito menos grave pero, requiere denuncia de la persona agraviada o su representante legal.",
@@ -12,13 +12,13 @@
       "respuesta_correcta": "c",
       "justificacion_general": "Pluralidad de delitos menos graves permiten la detención técnica.",
       "feedback_incorrectas": {
-        "a": "Incorrecto. Aunque algunos delitos requieren denuncia, la clave que ampara la detención policial en este supuesto práctico es la pluralidad de delitos menos graves.",
-        "b": "Incorrecto. A los menores infractores (a partir de los 14 años) sí se les puede detener aplicando la Ley de Responsabilidad Penal de los Menores si la gravedad de los hechos lo justifica."
+        "a": "Incorrecto. Aunque algunos delitos requieren denuncia, la pluralidad ampara la detención técnica.",
+        "b": "Incorrecto. A los menores infractores sí se les puede detener aplicando la Ley de Responsabilidad Penal del Menor."
       }
     },
     {
       "id": 2,
-      "bloque": "SUPUESTO S-035: Menores, Identificación y Tráfico",
+      "bloque": "Seguridad Ciudadana",
       "enunciado": "Los sujetos del ejercicio son responsables criminalmente con arreglo al Código Penal:",
       "opciones": {
         "a": "No, conforme al artículo 19 del Código penal.",
@@ -28,29 +28,13 @@
       "respuesta_correcta": "a",
       "justificacion_general": "Los menores de 18 años no tienen responsabilidad penal vía CP (Art. 19 CP).",
       "feedback_incorrectas": {
-        "b": "Incorrecto. El artículo 20 del CP regula las causas de exención (como anomalías psíquicas o legítima defensa), pero la minoría de edad se rige por el artículo 19 y su ley especial.",
-        "c": "Incorrecto. La opción 'a' sí es correcta al referenciar el precepto exacto (Art. 19)."
+        "b": "Incorrecto. El artículo 20 regula eximentes como la anomalía psíquica, no la minoría de edad.",
+        "c": "Incorrecto. La opción A es correcta."
       }
     },
     {
       "id": 3,
-      "bloque": "SUPUESTO S-035: Menores, Identificación y Tráfico",
-      "enunciado": "Si María negara la entrada a los agentes y les impidiera de forma activa su entrada en el domicilio (sin mandamiento ni flagrancia):",
-      "opciones": {
-        "a": "Procedería la detención de María por un delito de desobediencia grave al agente de la autoridad (artículo 556 CP).",
-        "b": "Procedería la identificación de María por una infracción a la normativa de seguridad ciudadana de desobediencia al agente de la autoridad (artículo 36.6 LOPSC).",
-        "c": "El agente no está amparado legalmente a la entrada en el domicilio al no darse los requisitos del artículo 18 de la Constitución (CE) o 15 de la LOPSC."
-      },
-      "respuesta_correcta": "c",
-      "justificacion_general": "Sin consentimiento, flagrancia o urgencia, la entrada es ilegítima.",
-      "feedback_incorrectas": {
-        "a": "Incorrecto. No existe delito de desobediencia si la orden policial de entrar es ilegítima por vulnerar el derecho fundamental a la inviolabilidad del domicilio.",
-        "b": "Incorrecto. Negarse a una entrada ilegítima en el propio domicilio es el ejercicio de un derecho constitucional, no una infracción de la LOPSC."
-      }
-    },
-    {
-      "id": 4,
-      "bloque": "SUPUESTO S-035: Menores, Identificación y Tráfico",
+      "bloque": "Seguridad Ciudadana",
       "enunciado": "Si a un ciudadano le incautan una dosis de cocaína en vía pública:",
       "opciones": {
         "a": "Se le propone para sanción por el artículo 36.6 LOPSC en grado mínimo.",
@@ -60,13 +44,45 @@
       "respuesta_correcta": "b",
       "justificacion_general": "Infracción por tenencia de drogas en lugares públicos (Art. 36.16 LOPSC).",
       "feedback_incorrectas": {
-        "a": "Incorrecto. El artículo 36.6 de la LOPSC tipifica la desobediencia o resistencia a la autoridad, no el consumo o tenencia ilícita de drogas.",
-        "c": "Incorrecto. Además de citar el artículo equivocado (36.6), propone directamente el grado medio sin que el supuesto describa circunstancias agravantes que lo justifiquen."
+        "a": "Incorrecto. El art 36.6 es desobediencia, no drogas.",
+        "c": "Incorrecto. El artículo correcto para drogas es el 36.16."
+      }
+    },
+    {
+      "id": 4,
+      "bloque": "Seguridad Ciudadana",
+      "enunciado": "¿Qué infracción comete Iván R. al portar una navaja automática de 10 cm sin causa justificada?",
+      "opciones": {
+        "a": "Infracción leve.",
+        "b": "Infracción grave del artículo 36.10 LOPSC.",
+        "c": "Delito de tenencia ilícita."
+      },
+      "respuesta_correcta": "b",
+      "justificacion_general": "Portar armas prohibidas (navaja automática) es infracción grave (Art. 36.10 LOPSC).",
+      "feedback_incorrectas": {
+        "a": "Incorrecto. Las armas prohibidas se sancionan como graves.",
+        "c": "Incorrecto. Salvo armas de fuego, suele ser sanción administrativa grave."
       }
     },
     {
       "id": 5,
-      "bloque": "SUPUESTO S-035: Menores, Identificación y Tráfico",
+      "bloque": "Seguridad Ciudadana",
+      "enunciado": "Sergio M. decide grabar la actuación policial con su móvil. ¿Cuál es la consecuencia jurídica?",
+      "opciones": {
+        "a": "Puede ser sancionado inmediatamente por grabar a los agentes.",
+        "b": "No puede grabar bajo ningún concepto.",
+        "c": "Puede grabar, pero su difusión posterior si pone en peligro a los agentes es infracción grave."
+      },
+      "respuesta_correcta": "c",
+      "justificacion_general": "La grabación es lícita; la difusión que ponga en peligro es infracción grave.",
+      "feedback_incorrectas": {
+        "a": "Incorrecto. Grabar en sí no es sancionable, lo es su mal uso.",
+        "b": "Incorrecto. Los ciudadanos pueden grabar actuaciones en vía pública."
+      }
+    },
+    {
+      "id": 6,
+      "bloque": "Tráfico",
       "enunciado": "El conductor de un turismo que se salta un STOP, circula a 29 km/h con tasa de 0,60 mg/l y colisiona, ha cometido:",
       "opciones": {
         "a": "Del artículo 152.2 CP + artículo 384 CP + artículo 379.2 СР.",
@@ -76,8 +92,136 @@
       "respuesta_correcta": "b",
       "justificacion_general": "Imprudencia grave con resultado de lesiones y abandono del lugar (152.1 + 382 bis CP).",
       "feedback_incorrectas": {
-        "a": "Incorrecto. En los concursos de normas de tráfico, la conducción bajo la influencia (379.2) suele quedar absorbida por la lesión por imprudencia grave. Además, sobra la imputación del 384.",
-        "c": "Incorrecto. Al omitir el artículo 382 bis, esta opción deja sin sancionar penalmente la conducta de abandonar el lugar del accidente, y califica erróneamente el nivel de imprudencia."
+        "a": "Incorrecto. En este concurso normativo se aplica el 152.1 y abandono del lugar.",
+        "c": "Incorrecto. Falta calificar el abandono del lugar (382 bis)."
+      }
+    },
+    {
+      "id": 7,
+      "bloque": "Tráfico",
+      "enunciado": "¿En qué artículo se recoge la obligación de un conductor con síntomas de ebriedad a someterse a las pruebas?",
+      "opciones": {
+        "a": "Artículo 23 RGCirculación.",
+        "b": "Artículo 22 RGCirculación.",
+        "c": "Artículo 21 RGCirculación."
+      },
+      "respuesta_correcta": "c",
+      "justificacion_general": "Obligación de someterse a pruebas de detección (Art. 21 RGCirculación).",
+      "feedback_incorrectas": {
+        "a": "Incorrecto. El 23 regula otro aspecto.",
+        "b": "Incorrecto. Es específicamente el artículo 21."
+      }
+    },
+    {
+      "id": 8,
+      "bloque": "Tráfico",
+      "enunciado": "¿Qué infracción comete un conductor que ofrece 100€ a los agentes para que 'se olviden' de una multa de radar?",
+      "opciones": {
+        "a": "Delito del artículo 419 CP (el policía) + Artículo 424 CP (el conductor).",
+        "b": "Delito del artículo 420 CP (el policía) + Artículo 424 CP (el conductor).",
+        "c": "Infracción administrativa del artículo 77.a LTSV."
+      },
+      "respuesta_correcta": "a",
+      "justificacion_general": "Cohecho pasivo (policía) y activo (conductor) (Art. 419 + 424 CP).",
+      "feedback_incorrectas": {
+        "b": "Incorrecto. Cita el 420 en lugar del 419 para el policía.",
+        "c": "Incorrecto. El intento de soborno excede la normativa de tráfico, es Código Penal."
+      }
+    },
+    {
+      "id": 9,
+      "bloque": "Espectáculos Públicos",
+      "enunciado": "Horario de cierre para discotecas y salas de fiesta según el Decreto 86/2013:",
+      "opciones": {
+        "a": "A las 04:00 horas.",
+        "b": "A las 05:00 horas.",
+        "c": "A las 06:00 horas."
+      },
+      "respuesta_correcta": "c",
+      "justificacion_general": "Horario de cierre para discotecas fijado a las 06:00 horas.",
+      "feedback_incorrectas": {
+        "a": "Incorrecto. Las 04:00h aplica a locales en zonas turísticas o bares musicales.",
+        "b": "Incorrecto. El límite máximo regulado para discotecas son las 06:00h."
+      }
+    },
+    {
+      "id": 10,
+      "bloque": "Espectáculos Públicos",
+      "enunciado": "Un local con aforo de 250 personas realiza actividades teatrales, música y tiene pista de baile. ¿Qué título habilitante requiere?",
+      "opciones": {
+        "a": "Comunicación previa.",
+        "b": "Autorización administrativa previa (AAP).",
+        "c": "Declaración responsable simple."
+      },
+      "respuesta_correcta": "b",
+      "justificacion_general": "Actividad musical con >150 personas requiere Autorización Administrativa Previa (AAP).",
+      "feedback_incorrectas": {
+        "a": "Incorrecto. La comunicación previa es para aforos menores a 150 personas.",
+        "c": "Incorrecto. No existe esa figura en este tramo de aforo y actividad."
+      }
+    },
+    {
+      "id": 11,
+      "bloque": "Espectáculos Públicos",
+      "enunciado": "¿Qué infracción supone el exceso de aforo del 7% en un local con capacidad máxima de 250 personas?",
+      "opciones": {
+        "a": "Infracción leve.",
+        "b": "Infracción grave según el artículo 63.3.",
+        "c": "Infracción muy grave."
+      },
+      "respuesta_correcta": "b",
+      "justificacion_general": "El exceso de aforo es una infracción grave según el artículo 63.3.",
+      "feedback_incorrectas": {
+        "a": "Incorrecto. Cualquier exceso de aforo que comprometa la evacuación supera la levedad.",
+        "c": "Incorrecto. No llega a considerarse muy grave por el porcentaje."
+      }
+    },
+    {
+      "id": 12,
+      "bloque": "Violencia de Género",
+      "enunciado": "Juan aprovecha que su pareja Samanta llega drogada y cae rendida para mantener relaciones sexuales sin que ella se dé cuenta:",
+      "opciones": {
+        "a": "Juan ha cometido un delito del artículo 180 CP con una pena de prisión de cinco a diez años.",
+        "b": "Juan ha cometido un delito del artículo 180 CP con una pena de prisión de dos a ocho años.",
+        "c": "Juan ha cometido un delito del artículo 180 CP con una pena de prisión de doce a quince años."
+      },
+      "respuesta_correcta": "c",
+      "justificacion_general": "Violación sobre persona con voluntad anulada (Art. 179.2 CP y 180).",
+      "feedback_incorrectas": {
+        "a": "Incorrecto. Penas demasiado bajas para una violación con vulnerabilidad.",
+        "b": "Incorrecto. Los años no se corresponden al subtipo agravado."
+      }
+    },
+    {
+      "id": 13,
+      "bloque": "Violencia de Género",
+      "enunciado": "Raquel discute con su pareja Bartolo y le escupe en la cara llamándole 'mierda':",
+      "opciones": {
+        "a": "Raquel es autora de un delito grave del código penal.",
+        "b": "Raquel ha cometido un delito castigado siempre con la pena de multa de uno a cuatro meses.",
+        "c": "Raquel ha cometido un delito castigado con la pena de localización permanente de 5 a 30 días, o trabajos en beneficio de la comunidad, o multa de 1 a 4 meses."
+      },
+      "respuesta_correcta": "c",
+      "justificacion_general": "Maltrato de obra sin lesión en ámbito de pareja (Art. 173.4+84.2 CP).",
+      "feedback_incorrectas": {
+        "a": "Incorrecto. No es un delito grave al no haber lesión física ni arma.",
+        "b": "Incorrecto. Omite las penas alternativas como la localización permanente."
+      }
+    },
+    {
+      "id": 14,
+      "bloque": "Violencia de Género",
+      "enunciado": "Sara graba una relación sexual con autorización de su pareja, pero luego muestra la grabación a sus amigas:",
+      "opciones": {
+        "a": "Sara ha cometido un delito con una pena de multa de uno a tres meses.",
+        "b": "Sara ha cometido un delito con una pena de multa de uno a tres meses en su mitad superior.",
+        "c": "Sara ha cometido un delito con una pena de prisión de tres meses a un año o multa de seis a doce meses en su mitad superior."
+      },
+      "respuesta_correcta": "c",
+      "justificacion_general": "Revelación de secretos por cónyuge/pareja (Art. 197.7 CP en mitad superior).",
+      "feedback_incorrectas": {
+        "a": "Incorrecto. Esta pena es demasiado leve.",
+        "b": "Incorrecto. Se tipifica por el 197.7 que conlleva mayor pena por la vulneración de la intimidad."
       }
     }
   ]

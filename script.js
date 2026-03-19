@@ -1,27 +1,52 @@
-let preguntas = [];
+let preguntasTotales = [];
+let preguntasFiltradas = [];
 let indiceActual = 0;
 
-// Cargar el archivo JSON
+// 1. Cargar el archivo JSON al abrir la web
 fetch('preguntas.json')
     .then(respuesta => respuesta.json())
     .then(datos => {
-        preguntas = datos.preguntas;
-        mostrarPregunta();
+        preguntasTotales = datos.preguntas;
     });
 
-function mostrarPregunta() {
-    const preguntaActual = preguntas[indiceActual];
+// 2. Lógica del botón Empezar
+document.getElementById('btn-empezar').onclick = () => {
+    const bloqueSeleccionado = document.getElementById('selector-bloque').value;
     
-    // Rellenar textos
+    // Filtrar las preguntas
+    if (bloqueSeleccionado === 'todos') {
+        preguntasFiltradas = [...preguntasTotales];
+    } else {
+        preguntasFiltradas = preguntasTotales.filter(p => p.bloque === bloqueSeleccionado);
+    }
+
+    // Comprobar si hay preguntas en esa categoría
+    if (preguntasFiltradas.length === 0) {
+        alert("Aún no has añadido preguntas para este bloque en el archivo JSON.");
+        return;
+    }
+
+    // Empezar el test
+    indiceActual = 0;
+    document.getElementById('pantalla-inicio').classList.add('oculto');
+    document.getElementById('contenedor-test').classList.remove('oculto');
+    document.getElementById('btn-volver').classList.add('oculto');
+    
+    mostrarPregunta();
+};
+
+// 3. Mostrar la pregunta en pantalla
+function mostrarPregunta() {
+    const preguntaActual = preguntasFiltradas[indiceActual];
+    
     document.getElementById('bloque-tema').innerText = preguntaActual.bloque;
-    document.getElementById('enunciado').innerText = preguntaActual.enunciado;
+    document.getElementById('enunciado').innerText = `${indiceActual + 1}. ${preguntaActual.enunciado}`;
     
     const divOpciones = document.getElementById('opciones');
-    divOpciones.innerHTML = ''; // Limpiar opciones anteriores
+    divOpciones.innerHTML = ''; 
     document.getElementById('feedback').className = 'oculto';
     document.getElementById('btn-siguiente').classList.add('oculto');
 
-    // Crear los botones de las opciones (a, b, c)
     for (const [letra, texto] of Object.entries(preguntaActual.opciones)) {
         const boton = document.createElement('button');
         boton.className = 'opcion';
@@ -31,12 +56,12 @@ function mostrarPregunta() {
     }
 }
 
+// 4. Verificar si es correcta o no
 function verificarRespuesta(letraElegida, botonPresionado) {
-    const preguntaActual = preguntas[indiceActual];
+    const preguntaActual = preguntasFiltradas[indiceActual];
     const feedbackDiv = document.getElementById('feedback');
     const botones = document.querySelectorAll('.opcion');
 
-    // Desactivar todos los botones para que no se pueda pulsar otra vez
     botones.forEach(b => b.disabled = true);
 
     if (letraElegida === preguntaActual.respuesta_correcta) {
@@ -48,7 +73,6 @@ function verificarRespuesta(letraElegida, botonPresionado) {
         feedbackDiv.innerText = "❌ " + preguntaActual.feedback_incorrectas[letraElegida];
         feedbackDiv.className = 'error';
         
-        // Resaltar también cuál era la correcta
         botones.forEach(b => {
             if(b.innerText.toLowerCase().startsWith(preguntaActual.respuesta_correcta)) {
                 b.classList.add('correcta');
@@ -56,19 +80,27 @@ function verificarRespuesta(letraElegida, botonPresionado) {
         });
     }
 
-    // Mostrar botón de siguiente
     document.getElementById('btn-siguiente').classList.remove('oculto');
 }
 
-// Botón siguiente
+// 5. Botón Siguiente
 document.getElementById('btn-siguiente').onclick = () => {
     indiceActual++;
-    if (indiceActual < preguntas.length) {
+    if (indiceActual < preguntasFiltradas.length) {
         mostrarPregunta();
     } else {
-        document.getElementById('enunciado').innerText = "¡Has terminado el test!";
+        // Pantalla final arreglada
+        document.getElementById('enunciado').innerText = `¡Test finalizado! Has completado ${preguntasFiltradas.length} preguntas.`;
         document.getElementById('opciones').innerHTML = "";
         document.getElementById('btn-siguiente').classList.add('oculto');
         document.getElementById('bloque-tema').innerText = "";
+        document.getElementById('feedback').className = 'oculto'; // <- Esto arregla el bug de tu captura
+        document.getElementById('btn-volver').classList.remove('oculto');
     }
+};
+
+// 6. Botón Volver al menú
+document.getElementById('btn-volver').onclick = () => {
+    document.getElementById('contenedor-test').classList.add('oculto');
+    document.getElementById('pantalla-inicio').classList.remove('oculto');
 };

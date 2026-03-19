@@ -54,3 +54,39 @@ button.opcion.incorrecta { background-color: #f8d7da; border-color: #dc3545; }
     cursor: pointer;
     width: 100%;
 }
+.btn-primario {
+    background-color: #0056b3;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 15px;
+    font-size: 16px;
+    font-weight: bold;
+}
+.btn-primario:hover { background-color: #004494; }
+
+.btn-secundario {
+    background-color: #6c757d;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 10px;
+    font-size: 16px;
+}
+.btn-secundario:hover { background-color: #5a6268; }
+
+select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
