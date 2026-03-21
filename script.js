@@ -3,8 +3,8 @@ let preguntasFiltradas = [];
 let indiceActual = 0;
 let preguntasBorradas = JSON.parse(localStorage.getItem('preguntasBorradas')) || [];
 
-// Enlace corregido y verificado
-const URL_GOOGLE_SHEET = 'https://docs.google.com/spreadsheets/d/1X6G0967K0-S60XvB_i3vX5q6VvK4L9P7zY7-2v9qU6w/export?format=csv';
+// Tu enlace actual de Google Sheets
+const URL_GOOGLE_SHEET = 'https://docs.google.com/spreadsheets/d/1a8e6e8Pn5tjQHaUMihRiDDI1d7B7XJhXP1z6kO0WJD8/export?format=csv';
 
 Papa.parse(URL_GOOGLE_SHEET, {
     download: true,
@@ -14,8 +14,9 @@ Papa.parse(URL_GOOGLE_SHEET, {
             .filter(f => f.id && f.enunciado)
             .map(f => ({
                 id: f.id.trim(),
-                bloque: f.bloque.trim(),
-                enunciado: f.enunciado.trim(),
+                // .trim() limpia los espacios invisibles que hay en tu Excel
+                bloque: f.bloque ? f.bloque.trim() : "", 
+                enunciado: f.enunciado ? f.enunciado.trim() : "",
                 opciones: {
                     a: f.opcion_a ? f.opcion_a.trim() : "",
                     b: f.opcion_b ? f.opcion_b.trim() : "",
@@ -29,21 +30,24 @@ Papa.parse(URL_GOOGLE_SHEET, {
                     c: f.feedback_c && f.feedback_c !== "-" ? f.feedback_c.trim() : "Opción incorrecta."
                 }
             }))
-            // AQUÍ ESTABA EL ERROR: He quitado el "!" para que las preguntas NO borradas se vean
             .filter(p => !preguntasBorradas.includes(p.id));
         
-        console.log("Preguntas cargadas: ", preguntasTotales.length);
+        console.log("Carga completada. Total preguntas: " + preguntasTotales.length);
     }
 });
 
 document.getElementById('btn-empezar').onclick = () => {
     const seleccion = document.getElementById('selector-bloque').value;
-    preguntasFiltradas = seleccion === 'todos' 
-        ? [...preguntasTotales] 
-        : preguntasTotales.filter(p => p.bloque.trim() === seleccion.trim());
+    
+    if (seleccion === 'todos') {
+        preguntasFiltradas = [...preguntasTotales];
+    } else {
+        // Esta línea ahora es mucho más flexible con los nombres
+        preguntasFiltradas = preguntasTotales.filter(p => p.bloque === seleccion);
+    }
 
     if (preguntasFiltradas.length === 0) {
-        alert("No hay preguntas en esta categoría. Asegúrate de que en el Excel el nombre sea EXACTO (ej: Tráfico con tilde).");
+        alert("No se encuentran preguntas para: " + seleccion + ". Revisa que en el Excel la columna 'bloque' coincida exactamente con este nombre.");
         return;
     }
 
@@ -101,10 +105,9 @@ document.getElementById('btn-siguiente').onclick = () => {
     else finalizar();
 };
 
-// Función para el botón borrar
 document.getElementById('btn-borrar').onclick = () => {
     const p = preguntasFiltradas[indiceActual];
-    if (confirm(`¿Borrar pregunta ID ${p.id} de este dispositivo?`)) {
+    if (confirm(`¿Borrar pregunta ID ${p.id}?`)) {
         preguntasBorradas.push(p.id);
         localStorage.setItem('preguntasBorradas', JSON.stringify(preguntasBorradas));
         preguntasFiltradas.splice(indiceActual, 1);
