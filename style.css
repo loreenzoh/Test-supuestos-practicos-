@@ -43,17 +43,10 @@ button.opcion.incorrecta { background-color: #f8d7da; border-color: #dc3545; }
 }
 #feedback.exito { background-color: #d4edda; color: #155724; }
 #feedback.error { background-color: #f8d7da; color: #721c24; }
-.oculto { display: none; }
-#btn-siguiente {
-    margin-top: 20px;
-    padding: 10px 20px;
-    background-color: #0056b3;
-    color: white;
-    border: none;
-    border-radius: 5px;
-    cursor: pointer;
-    width: 100%;
-}
+
+.oculto { display: none !important; }
+
+/* Botones */
 .btn-primario {
     background-color: #0056b3;
     color: white;
@@ -80,6 +73,19 @@ button.opcion.incorrecta { background-color: #f8d7da; border-color: #dc3545; }
     font-size: 16px;
 }
 .btn-secundario:hover { background-color: #5a6268; }
+
+.btn-peligro {
+    background-color: #dc3545;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 10px;
+    font-size: 14px;
+}
+.btn-peligro:hover { background-color: #c82333; }
 
 select {
     width: 100%;
