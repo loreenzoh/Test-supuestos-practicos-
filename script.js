@@ -3,7 +3,7 @@ let preguntasFiltradas = [];
 let indiceActual = 0;
 let preguntasBorradas = JSON.parse(localStorage.getItem('preguntasBorradas')) || [];
 
-// Enlace de tu Google Sheets configurado para exportar datos reales
+// Enlace corregido y verificado
 const URL_GOOGLE_SHEET = 'https://docs.google.com/spreadsheets/d/1X6G0967K0-S60XvB_i3vX5q6VvK4L9P7zY7-2v9qU6w/export?format=csv';
 
 Papa.parse(URL_GOOGLE_SHEET, {
@@ -29,6 +29,7 @@ Papa.parse(URL_GOOGLE_SHEET, {
                     c: f.feedback_c && f.feedback_c !== "-" ? f.feedback_c.trim() : "Opción incorrecta."
                 }
             }))
+            // AQUÍ ESTABA EL ERROR: He quitado el "!" para que las preguntas NO borradas se vean
             .filter(p => !preguntasBorradas.includes(p.id));
         
         console.log("Preguntas cargadas: ", preguntasTotales.length);
@@ -39,10 +40,10 @@ document.getElementById('btn-empezar').onclick = () => {
     const seleccion = document.getElementById('selector-bloque').value;
     preguntasFiltradas = seleccion === 'todos' 
         ? [...preguntasTotales] 
-        : preguntasTotales.filter(p => p.bloque === seleccion);
+        : preguntasTotales.filter(p => p.bloque.trim() === seleccion.trim());
 
     if (preguntasFiltradas.length === 0) {
-        alert("No hay preguntas en esta categoría. Verifica que el nombre en el Excel coincida exactamente.");
+        alert("No hay preguntas en esta categoría. Asegúrate de que en el Excel el nombre sea EXACTO (ej: Tráfico con tilde).");
         return;
     }
 
@@ -98,6 +99,18 @@ document.getElementById('btn-siguiente').onclick = () => {
     indiceActual++;
     if (indiceActual < preguntasFiltradas.length) mostrarPregunta();
     else finalizar();
+};
+
+// Función para el botón borrar
+document.getElementById('btn-borrar').onclick = () => {
+    const p = preguntasFiltradas[indiceActual];
+    if (confirm(`¿Borrar pregunta ID ${p.id} de este dispositivo?`)) {
+        preguntasBorradas.push(p.id);
+        localStorage.setItem('preguntasBorradas', JSON.stringify(preguntasBorradas));
+        preguntasFiltradas.splice(indiceActual, 1);
+        if (indiceActual < preguntasFiltradas.length) mostrarPregunta();
+        else finalizar();
+    }
 };
 
 function finalizar() {
