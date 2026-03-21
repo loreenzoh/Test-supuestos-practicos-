@@ -1,10 +1,13 @@
+alert("PASO 1: El cerebro de la web está encendido y funcionando.");
+
 let preguntasTotales = [];
 let preguntasFiltradas = [];
 let indiceActual = 0;
 let preguntasBorradas = JSON.parse(localStorage.getItem('preguntasBorradas')) || [];
 
-// 1. PEGA TU ENLACE AQUÍ (Asegúrate de no borrar las comillas simples ' ' que lo rodean)
-let URL_GOOGLE_SHEET = 'https://docs.google.com/spreadsheets/d/1a8e6e8Pn5tjQHaUMihRiDDI1d7B7XJhXP1z6kO0WJD8/edit?usp=drivesdk';
+// PEGA TU ENLACE AQUÍ (dejando las comillas)
+let URL_GOOGLE_SHEET = 'https://docs.google.com/spreadsheets/d/1a8e6e8Pn5tjQHaUMihRiDDI1d7B7XJhXP1z6kO0WJD8/edit?usp=drivesdk'
+;
 
 if (URL_GOOGLE_SHEET.includes('/edit')) {
     URL_GOOGLE_SHEET = URL_GOOGLE_SHEET.split('/edit')[0] + '/export?format=csv';
@@ -35,9 +38,11 @@ Papa.parse(URL_GOOGLE_SHEET, {
                 }
             }))
             .filter(p => !preguntasBorradas.includes(p.id));
+            
+        alert("PASO 2: ¡Excel conectado! Hay " + preguntasTotales.length + " preguntas cargadas.");
     },
     error: function(error) {
-        alert("Hubo un error cargando el Excel. Revisa el enlace.");
+        alert("ERROR: No se pudo conectar con el Excel. Revisa el enlace o los permisos.");
     }
 });
 
@@ -49,7 +54,7 @@ document.getElementById('btn-empezar').onclick = () => {
         preguntasFiltradas = preguntasTotales.filter(p => p.bloque === bloqueSeleccionado);
     }
     if (preguntasFiltradas.length === 0) {
-        alert("Todavía no has añadido preguntas para este bloque en tu Excel o el enlace está mal.");
+        alert("Todavía no has añadido preguntas para este bloque en tu Excel o hay un fallo en los nombres.");
         return;
     }
     indiceActual = 0;
